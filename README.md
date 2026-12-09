@@ -1,4 +1,4 @@
-# Your Data Science Website: An Online CV and Portfolio on GitHub Pages
+# Make a personal website - online CV and portfolio on GitHub pages
 
 ## Files in this template
 
@@ -10,13 +10,13 @@
 | `assets/photo.svg` | A placeholder photo. Replace it with your own, or delete the image from `index.html` |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are (keep this) |
 
-## What you're making
+## This template - personal website
 
 You're making a personal website that works as an online CV and a portfolio of your projects! You'll put the link on your CV, LinkedIn and GitHub profile.
 
-There's no single right way to do this - look at other people's sites and use any style you like. Spend most of your time on the content: your CV and your projects!
+There's no single right way to do this - look at other people's sites and style after any style you like (or come up with your own style). Spend most of your time on the content: your CV and your projects!
 
-This template is at https://github.com/dsep-ethz/website-template. You can use it as it is, change it, or use something else.
+This template is at https://github.com/dsep-ethz/website-template. You can use it as it is, change it, or use something else! This is just a starting point.
 
 ## Setting up the site
 
@@ -124,9 +124,8 @@ Whichever you choose, make sure the site is easy to read and works on a phone.
 
 ### Content
 
-- Show 3–5 good projects rather than many small ones. Your module work and final project are good starting points.
+- (optional but helpful) Show 3–5 good projects rather than many small ones. Your module work and final project are good starting points.
 - Describe the problem and the result, not just the method. "Protected areas covered X% of priority habitat" tells the reader more than "Used prioritizr".
-- Compare your results to a baseline.
 - Make sure every linked repository has a README, a list of the packages it needs (or an `renv.lock` file), and code that runs from start to finish.
 - Keep your name, dates and job titles the same on your site, CV, LinkedIn and GitHub.
 
@@ -134,18 +133,8 @@ Whichever you choose, make sure the site is easy to read and works on a phone.
 
 - Check the university's rules before you post solutions to assessed coursework.
 - Get permission before you share work from an industry project or an internship.
-- Don't publish personal data, confidential data, API keys or passwords. If you commit a key by accident, change the key. Deleting the file doesn't remove it from the Git history.
+- Don't publish personal data, confidential data, API keys or passwords. If you commit a key by accident, change the key. Deleting the file doesn't remove it from the Git history...
 - Only claim work you did yourself.
 
-## Checklist
 
-- [ ] Your name, programme and the kind of job you want are at the top of the page
-- [ ] Your CV PDF is up to date and the link works
-- [ ] You have 3–5 projects, each with a result and a link
-- [ ] Linked repositories have READMEs and contain no keys or private data
-- [ ] You have permission for any industry or internship work
-- [ ] All links work
-- [ ] You've checked the site on a phone
-- [ ] The link is on your CV, LinkedIn and GitHub profile
-
-Add new projects to the site as you finish them.
+Add new projects to the site as you finish them!
