@@ -4,8 +4,8 @@
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Your homepage, with sections for your intro, projects, skills, experience and contact details |
-| `projects/project-template.html` | Optional project page. Make a copy for each project you write up, or delete  |
+| `index.html` |  homepage, with sections for your intro, projects, skills, experience and contact details |
+| `projects/project-template.html` | Optional project page example. Make a copy for each project you write up, or delete  |
 | `assets/style.css` | Styling - to change the main color, edit `--accent` at the top of the file |
 | `assets/photo.svg` | A placeholder photo. Replace it with your own, or delete the image from `index.html` |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are (keep this) |
