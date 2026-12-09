@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Change the title and description. They show up in search results and link previews. -->
+  <title>Your Name</title>
+  <meta name="description" content="Your Name: projects and CV.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Your Name</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li class="hide-sm"><a href="#skills">Skills</a></li>
+      <li class="hide-sm"><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <!-- Intro: who you are, what you work on, and what you're looking for. -->
+  <header class="hero">
+    <div>
+      <h1>Your Name</h1>
+      <p class="role">[Programme] · ETH Zurich · Graduating [Month Year]</p>
+      <p class="pitch">[2–3 sentences: what you work on, your background, and the kind of job or next step you're looking for.]</p>
+      <div class="buttons">
+        <a class="btn primary" href="assets/Your_Name_CV.pdf">Download CV</a>
+        <a class="btn" href="https://github.com/YOUR-USERNAME">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+        <a class="btn" href="mailto:you@example.com">Email</a>
+      </div>
+    </div>
+    <!-- Optional photo. Replace assets/photo.svg with your own, or delete this line. -->
+    <img class="photo" src="assets/photo.svg" alt="Photo of Your Name">
+  </header>
+
+  <!-- Projects: 3–5. The titles below are examples from DSEP modules. Replace them with your own work.
+       "Write-up" links to an optional project page. If you don't make one, delete that link and keep "Code". -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <article class="card featured">
+        <h3>[Final project title]</h3>
+        <ul class="tags"><li>R</li><li>[method]</li><li>[data]</li></ul>
+        <p>[The policy question, the data you used, and what you found.]</p>
+        <div class="links">
+          <a href="projects/project-template.html">Write-up →</a>
+          <a href="https://github.com/YOUR-USERNAME/REPO">Code</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Vegetation change in Switzerland from satellite data</h3>
+        <ul class="tags"><li>R</li><li>STAC</li><li>NDVI</li></ul>
+        <p>[What you mapped and what you found.]</p>
+        <div class="links"><a href="#">Write-up →</a><a href="#">Code</a></div>
+      </article>
+
+      <article class="card">
+        <h3>What climate policy documents prioritise</h3>
+        <ul class="tags"><li>R</li><li>Text analysis</li></ul>
+        <p>[What documents you analysed and what you found.]</p>
+        <div class="links"><a href="#">Write-up →</a><a href="#">Code</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Did the policy work? A difference-in-differences analysis</h3>
+        <ul class="tags"><li>R</li><li>Causal inference</li></ul>
+        <p>[The policy, the comparison you used, and the estimated effect.]</p>
+        <div class="links"><a href="#">Write-up →</a><a href="#">Code</a></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Skills: list only what you have actually used. -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Programming</h3><p>R, [other languages]</p></div>
+      <div><h3>Spatial data</h3><p>[e.g. STAC catalogs, cloud-native geospatial workflows]</p></div>
+      <div><h3>Methods</h3><p>[e.g. text analysis, spatial optimization, difference-in-differences]</p></div>
+      <div><h3>Tools</h3><p>Git, GitHub, VS Code, [others]</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience &amp; education</h2>
+    <ul class="timeline">
+      <li>
+        <span class="when">[Years]</span>
+        <div>
+          <h3>[Degree]</h3>
+          <p class="where">ETH Zurich</p>
+          <p>[Relevant courses, thesis topic.]</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">[Years]</span>
+        <div>
+          <h3>[Role or previous degree]</h3>
+          <p class="where">[Organisation]</p>
+          <p>[What you did.]</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Your Name</span>
+    <span><a href="https://github.com/YOUR-USERNAME">GitHub</a> · <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
