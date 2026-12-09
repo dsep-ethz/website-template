@@ -5,16 +5,16 @@
 | File | What it is |
 | --- | --- |
 | `index.html` | Your homepage, with sections for your intro, projects, skills, experience and contact details |
-| `projects/project-template.html` | Optional project page. Make a copy for each project you write up, or delete the folder. |
-| `assets/style.css` | Styling for every page. To change the main colour, edit `--accent` at the top of the file. |
-| `assets/photo.svg` | A placeholder photo. Replace it with your own, or delete the image from `index.html`. |
-| `.nojekyll` | Tells GitHub Pages to publish the files as they are. Leave it in. |
+| `projects/project-template.html` | Optional project page. Make a copy for each project you write up, or delete  |
+| `assets/style.css` | Styling - to change the main color, edit `--accent` at the top of the file |
+| `assets/photo.svg` | A placeholder photo. Replace it with your own, or delete the image from `index.html` |
+| `.nojekyll` | Tells GitHub Pages to publish the files as they are (keep this) |
 
 ## What you're making
 
-You're making a personal website that works as an online CV and a portfolio of your projects. You'll put the link on your CV, LinkedIn and GitHub profile.
+You're making a personal website that works as an online CV and a portfolio of your projects! You'll put the link on your CV, LinkedIn and GitHub profile.
 
-There's no single right way to do it. Look at other people's sites and use any style you like. Spend most of your time on the content: your CV and your projects.
+There's no single right way to do this - look at other people's sites and use any style you like. Spend most of your time on the content: your CV and your projects!
 
 This template is at https://github.com/dsep-ethz/website-template. You can use it as it is, change it, or use something else.
 
