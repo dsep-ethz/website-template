@@ -120,6 +120,24 @@ You don't have to use this template. These options are all free on GitHub Pages:
 
 Whichever you choose, make sure the site is easy to read and works on a phone.
 
+### Turning another project repository into a website (optional/FYI)
+
+Any public repository can have its own website, not just `YOUR-USERNAME.github.io`. It will be at `https://YOUR-USERNAME.github.io/REPO-NAME`. You can use this to publish a project report and link to it from your portfolio.
+
+1. Render your report to HTML in a folder called `docs`, and name the file `index.html`.
+   - **Quarto:** add this to `_quarto.yml`, then run `quarto render`:
+     ```yaml
+     project:
+       output-dir: docs
+     ```
+   - **R Markdown:** run `rmarkdown::render("report.Rmd", output_file = "index.html", output_dir = "docs")`
+2. Commit and push the `docs` folder.
+3. In the repository, go to **Settings → Pages**. Set Source to **Deploy from a branch**, Branch to **main** and the folder to **/docs**. Click **Save**.
+4. After one to two minutes, the report is live at `https://YOUR-USERNAME.github.io/REPO-NAME`.
+5. On your portfolio, you can point the project's link to this address
+
+If there's no `index.html`, GitHub shows the repository's `README.md` as the page instead (you might prefer this format, which also works!)
+
 ## Tips
 
 ### Content
